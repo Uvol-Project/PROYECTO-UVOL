@@ -4,7 +4,7 @@ function App() {
   return (
     <>
       <h1 class="text-3xl font-bold underline">
-        Hello Uvolllll!</h1>
+        Hello Uvol!!!!</h1>
     </>
   );
 }
